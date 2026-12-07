@@ -1,21 +1,20 @@
-# Instructions
-Now you have the opportunity to create a menu of typical dishes from our country! Your menu can work however you want.
+# Instrucciones
+¡Ahora tienes la oportunidad de crear un menú de platos típicos de nuestro país! Puedes estructurar tu menú como prefieras.
 
-First, let's separate our *interactive* logic into the `main()` function, as follows:
+Primero, vamos a separar nuestra lógica *interactiva* en la función `main()`, de la siguiente manera:
 
 ```
 def main():
-print("Hello, students!")
+print("¡Hola, estudiantes!")
 
 if __name__=="__main__":
 main()
 ```
 
-This is recycled Python code, which will only be executed when a person invokes the program. All your code should be inside a function, whether this `main()` function (where you can include elements such as input statements) or another function.
+Se trata de un patrón común en Python; este código solo se ejecutará cuando alguien inicie el programa. Todo tu código debe estar contenido dentro de una función, ya sea esta función `main()` (donde puedes incluir elementos como instrucciones de entrada de datos) u otra función distinta.
 
-Automatic grading will be based on the functionality of the following function (which must be built into your program):
+La calificación automática se basará en la funcionalidad de la siguiente función (que debe estar integrada en tu programa):
+* `dish_fetch(num)`: Esta función debe existir en tu programa. Debe recibir un número como entrada y generar un diccionario con la información del plato asociado a dicho número.
 
-* `dish_fetch(num)`: This function must exist in your program. It must take a number as input and generate a dictionary with the information about that dish related to that number.
-
-**Remember**: This project will be graded automatically, and computers are very literal! 
-**Note:** Use the tests! There's nothing wrong with repeating them until you pass. It's not cheating!
+**Recuerda**: Este proyecto será evaluado de forma automática, ¡y las computadoras son muy literales! 
+**Nota:** ¡Utiliza las pruebas! No hay nada de malo en repetirlas hasta que las superes. ¡No es hacer trampa!
